@@ -1,0 +1,8 @@
+node_modules/
+out/
+voice_cache/
+*.wav
+*.mp4
+engine/public/assets/
+__pycache__/
+.env
